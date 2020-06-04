@@ -38,7 +38,7 @@ The following ER diagram describes the object relationships for this project:
 ![ER Diagram](https://github.com/osu-cass/DotNetCoreTraining/wiki/images/ermodel.jpg)
 
 - Begin by creating models which will be used to generate the database.
-    - These models are to be added to `Dal / Models`. The `Room` model has been partially created for you.
+    - These models are to be added to `Data / Models`. The `Room` model has been partially created for you.
 
 When you get to the `Person` and `Role` relationsip, notice that it is a many-to-many relationship. This means that a Person can have many Roles, and a Role can have many People, which requires an additional model in order to maintain the relationship between the two models. See [the docs](https://docs.microsoft.com/en-us/ef/core/modeling/relationships#many-to-many) to learn how to do this. You will have to modify the `PeopleProContext` class in the Dal (Data Folder) layer of the project. 
 
