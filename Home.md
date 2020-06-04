@@ -28,7 +28,7 @@ If you are having trouble using git and github to manage this training project, 
   * Testing
 
 # Getting the Project Locally
-- Install the latest .NET Core version (1.0.0-preview2-1-003177 at time of writing).
+- Install the latest .NET Core version (3.1 at time of writing).
     - Verify by running the command `dotnet --version` in a command prompt.
 - Clone the project from this GitHub repo and open it in Visual Studio 2015.
 
