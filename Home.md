@@ -31,6 +31,7 @@ If you are having trouble using git and github to manage this training project, 
 - Install the latest .NET Core version (3.1 at time of writing).
     - Verify by running the command `dotnet --version` in a command prompt.
 - Clone the project from this GitHub repo and open it in Visual Studio 2019.
+- The MySQL database may not be supported on Mac
 
 # Project Overview
 The following ER diagram describes the object relationships for this project:
